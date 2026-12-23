@@ -107,10 +107,10 @@ List of platforms aggregating open source information.
 
 ### Insight
 - [CHAOSS](https://chaoss.community) - Community that defines metrics and builds tools for measuring the health of open source projects.
-- [OpenSSF Scorecard](https://scorecard.dev) - Automated checks that assess open source projects for risky security practices.
 - [is it really FOSS?](https://isitreallyfoss.com) - Independent reviews of whether projects are as free and open source as advertised.
 - [Open Hub](https://www.openhub.net) - Directory for discovering, tracking and comparing open source projects.
 - [Open Source Study Switzerland](https://oss-studie.ch) - Survey results on open source use and trends in Swiss companies and public authorities, in German.
+- [OpenSSF Scorecard](https://scorecard.dev) - Automated checks that assess open source projects for risky security practices.
 
 ### Ranking
 - [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss institutions that release open source software.
