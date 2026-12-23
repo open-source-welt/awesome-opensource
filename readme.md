@@ -1,6 +1,6 @@
 # Awesome Open Source Ecosystem [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of awesome resources on Open Source itself
+> Open source beyond the code: its organizations, practices and platforms.
 
 
 ## Contents
