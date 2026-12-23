@@ -9,10 +9,14 @@
 
 - [Alternatives](#alternatives)
 - [Badges](#badges)
+- [Events](#events)
 - [Foundations](#foundations)
 - [Groups](#groups)
+- [Guides](#guides)
+- [Licensing](#licensing)
 - [Organizations](#organizations)
 - [Platforms](#platforms)
+- [Policies](#policies)
 - [Practices](#practices)
 
 
@@ -34,6 +38,11 @@ List of qualitative and quantitative open source badges.
 - [Shields.io](https://shields.io) - Quality metadata badges for open source projects.
 
 
+## Events
+
+- [DINAcon](https://dinacon.ch) - Annual Swiss conference on digital sustainability, including open source software, open data and digital policy.
+
+
 ## Foundations
 
 - [Apache Software Foundation](https://www.apache.org) - A 501(c)3 non-profit public charity organization incorporated in the United States of America.
@@ -49,6 +58,23 @@ List of groups that drive Open Source Program Offices (OSPOs).
 - [Open Source Observatory (OSOR)](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor) - OSOR is a place where the Free and Open Source software community can come together to publish news, find out about events, find relevant open source software solutions and read about the use of Free and Open Source in public administrations across and beyond Europe.
 - [OSPO Alliance](https://ospo-alliance.org) - Platform for sharing and promoting world class materials on good governance for Open Source Program Offices.
 - [TODO Group](https://todogroup.org) - Vendor-neutral community of practitioners that develops guides, research and tools for running an Open Source Program Office.
+
+
+## Guides
+
+- [Good Governance Initiative](https://ospo-alliance.org/ggi/) - Blueprint by European organizations for introducing open source policies and setting up an Open Source Program Office.
+- [Open Source Guides](https://opensource.guide) - Practical advice on contributing to, launching, growing and maintaining open source projects.
+- [OSPO Career Path](https://github.com/todogroup/ospo-career-path) - Free, vendor-neutral training courses on managing open source in organizations, including the OSPO 101 course.
+- [OSPO Case Studies](https://todogroup.org/resources/case-studies/) - Organizations from different sectors explain how they run their Open Source Program Offices.
+
+
+## Licensing
+
+- [Creative Commons Licenses](https://creativecommons.org/cc-licenses/) - Standard licenses for sharing content such as texts, images and educational material.
+- [DCO App](https://github.com/apps/dco) - GitHub App that checks whether contributors have signed off their commits under the Developer Certificate of Origin.
+- [Four Freedoms](https://fsfe.org/freesoftware/freesoftware.en.html) - Explanation of the rights to use, study, share and improve software that define Free Software.
+- [Open Source Definition](https://opensource.org/osd) - Criteria that the distribution terms of open source software must meet.
+- [OSI Approved Licenses](https://opensource.org/licenses) - Reference of all licenses that the Open Source Initiative has approved as open source.
 
 
 ## Organizations
@@ -68,20 +94,32 @@ List of groups that drive Open Source Program Offices (OSPOs).
 
 List of platforms aggregating open source information.
 
+### Directory
+- [OSS Directory](https://www.ossdirectory.com) - Swiss directory of open source providers, products, customers and success stories.
+
 ### Insight
 - [is it really FOSS?](https://isitreallyfoss.com) - Where Projects are Evaluated To see if they're as free and open source as advertised.
 - [Open Hub](https://www.openhub.net) - Discover, Track and Compare Open Source.
+- [Open Source Study Switzerland](https://oss-studie.ch) - Survey results on open source use and trends in Swiss companies and public authorities, in German.
 
 ### Ranking
 - [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss Institutions Releasing Open Source Software.
+
+
+## Policies
+
+- [EMBAG](https://www.fedlex.admin.ch/eli/cc/2023/682/de#art_9) - Swiss federal law whose Article 9 requires federal authorities to publish the source code of the software they develop, unless third-party rights or security reasons prevent it.
+- [Zalando Open Source](https://opensource.zalando.com) - Example of how a company documents its open source principles and supports employees who contribute.
 
 
 ## Practices
 
 List of open source practices.
 
+- [InnerSource Commons](https://innersourcecommons.org) - Community that shares knowledge about applying open source practices inside organizations.
 - [InnerSource Patterns](https://patterns.innersourcecommons.org) - Best Practices in pattern format - Easy to understand, evaluate, and apply.
 - [Open Practice Library](https://openpracticelibrary.com) - Iterative process model practices for rapidly developing digital products.
+- [Semantic Versioning](https://semver.org) - Specification for version numbers that tells users whether a release contains breaking changes.
 
 
 ## Contributing
