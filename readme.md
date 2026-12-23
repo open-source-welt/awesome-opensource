@@ -24,17 +24,15 @@
 
 List of open source alternative sites.
 - [AlternativeTo](https://alternativeto.net) - Crowdsourced software recommendations.
-- [awesome-selfhosted](https://awesome-selfhosted.net) - List of Free Software network services and web applications which can be hosted on your own server.
-- [openalternative.co](https://openalternative.co) - Discover Open Source Alternatives to Popular Software.
-- [OpenSourceAlternative.To](https://www.opensourcealternative.to) - Open Source Alternative To Proprietary Software.
-- [OPENSOURCE Builders](https://opensource.builders) - Open-source alternatives.
+- [awesome-selfhosted](https://awesome-selfhosted.net) - Community list of free software network services and web applications that can be hosted on your own servers.
+- [openalternative.co](https://openalternative.co) - Curated directory of open source alternatives to popular software and SaaS products.
 
 
 ## Badges
 
 List of qualitative and quantitative open source badges.
 
-- [OpenSSF Best Practices](https://www.bestpractices.dev) - The Open Source Security Foundation (OpenSSF) Best Practices badge is a way for Free/Libre and Open Source Software (FLOSS) projects to show that they follow best practices.
+- [OpenSSF Best Practices](https://www.bestpractices.dev) - Free self-certification that shows which best practices an open source project follows.
 - [Shields.io](https://shields.io) - Quality metadata badges for open source projects.
 
 
@@ -47,7 +45,7 @@ List of qualitative and quantitative open source badges.
 
 ## Foundations
 
-- [Apache Software Foundation](https://www.apache.org) - A 501(c)3 non-profit public charity organization incorporated in the United States of America.
+- [Apache Software Foundation](https://www.apache.org) - Non-profit home of community-led projects that offers neutral governance, tools and support.
 - [Eclipse Foundation](https://www.eclipse.org) - International non-profit association that hosts more than 450 open source projects for industry collaboration.
 - [Linux Foundation](https://www.linuxfoundation.org) - Neutral host for open technology projects that supports them with infrastructure, business operations, training and events.
 - [FSFE](https://fsfe.org) - Free Software Foundation Europe, a charity that promotes software freedom through public awareness, policy advocacy and legal support.
@@ -57,8 +55,8 @@ List of qualitative and quantitative open source badges.
 
 List of groups that drive Open Source Program Offices (OSPOs).
 
-- [Open Source Observatory (OSOR)](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor) - OSOR is a place where the Free and Open Source software community can come together to publish news, find out about events, find relevant open source software solutions and read about the use of Free and Open Source in public administrations across and beyond Europe.
-- [OSPO Alliance](https://ospo-alliance.org) - Platform for sharing and promoting world class materials on good governance for Open Source Program Offices.
+- [Open Source Observatory (OSOR)](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor) - European Commission platform with news, events and solutions on open source in public administrations.
+- [OSPO Alliance](https://ospo-alliance.org) - Community that shares guidance and experience on open source governance and Open Source Program Offices.
 - [TODO Group](https://todogroup.org) - Vendor-neutral community of practitioners that develops guides, research and tools for running an Open Source Program Office.
 
 
@@ -81,14 +79,14 @@ List of groups that drive Open Source Program Offices (OSPOs).
 
 ## Organizations
 
-- [APELL](https://www.apell.info) - Association Professionnelle Européenne du Logiciel Libre is Europe’s Open Source Business Association.
+- [APELL](https://www.apell.info) - European umbrella organization of national open source business associations, founded in 2020.
 - [CH Open](https://www.ch-open.ch) - Swiss association that has promoted open source software and open standards since 1982 through working groups, events and political advocacy.
 - [CNLL](https://cnll.fr) - French federation of regional open source business clusters that represents more than 200 companies.
 - [COSS.fi](https://coss.fi) - Finnish Centre for Open Systems and Solutions, which connects companies, the public sector, academia and communities around open technologies.
-- [GFOSS](https://gfoss.eu) - Open Technologies Alliance (GFOSS)  is a non-profit organization founded in 2008, 37 Universities and Research Centers are shareholders of GFOSS.
+- [GFOSS](https://gfoss.eu) - Greek non-profit of universities, research centers and public-benefit bodies that advances free software, open data and open standards.
 - [OSBA - Open Source Business Alliance](https://osb-alliance.de) - German open source industry association that campaigns for digital sovereignty and open source in public procurement.
 - [OSSBIG](https://www.ossbig.at) - Austrian network of IT leaders from business, academia and public administration that promotes open source as part of digital strategies.
-- [Open Source Initiative](https://opensource.org) - As a steward of the Open Source Definition, we set the foundation for the Open source Software ecosystem.
+- [Open Source Initiative](https://opensource.org) - Steward of the Open Source Definition that approves licenses and advocates for open source.
 - [Open Source Sweden](https://opensourcesweden.org) - Swedish industry association of open source suppliers that works on procurement, policy and open standards.
 
 
@@ -101,12 +99,12 @@ List of platforms aggregating open source information.
 - [OSS Directory](https://www.ossdirectory.com) - Swiss directory of open source providers, products, customers and success stories.
 
 ### Insight
-- [is it really FOSS?](https://isitreallyfoss.com) - Where Projects are Evaluated To see if they're as free and open source as advertised.
-- [Open Hub](https://www.openhub.net) - Discover, Track and Compare Open Source.
+- [is it really FOSS?](https://isitreallyfoss.com) - Independent reviews of whether projects are as free and open source as advertised.
+- [Open Hub](https://www.openhub.net) - Directory for discovering, tracking and comparing open source projects.
 - [Open Source Study Switzerland](https://oss-studie.ch) - Survey results on open source use and trends in Swiss companies and public authorities, in German.
 
 ### Ranking
-- [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss Institutions Releasing Open Source Software.
+- [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss institutions that release open source software.
 
 
 ## Policies
@@ -120,8 +118,8 @@ List of platforms aggregating open source information.
 List of open source practices.
 
 - [InnerSource Commons](https://innersourcecommons.org) - Community that shares knowledge about applying open source practices inside organizations.
-- [InnerSource Patterns](https://patterns.innersourcecommons.org) - Best Practices in pattern format - Easy to understand, evaluate, and apply.
-- [Open Practice Library](https://openpracticelibrary.com) - Iterative process model practices for rapidly developing digital products.
+- [InnerSource Patterns](https://patterns.innersourcecommons.org) - Reviewed best practices for using open source collaboration inside organizations, written as reusable patterns.
+- [Open Practice Library](https://openpracticelibrary.com) - Collection of practices that help teams collaborate and deliver digital products iteratively.
 - [Semantic Versioning](https://semver.org) - Specification for version numbers that tells users whether a release contains breaking changes.
 
 
