@@ -52,14 +52,14 @@ List of groups that drive Open Source Program Offices (OSPOs).
 ## Organizations
 
 - [APELL](https://www.apell.info) - Association Professionnelle Européenne du Logiciel Libre is Europe’s Open Source Business Association.
-- [CH Open](https://www.ch-open.ch) - Verein zur Förderung von Open Source Software und offenen Standards in der Schweiz.
-- [CNLL](https://cnll.fr) - Le CNLL, aussi appelé Union des entreprises du logiciel libre et du numérique ouvert, a vocation à représenter la filière du Logiciel Libre et du Numérique Ouvert en France.
-- [COSS.fi](https://coss.fi) - Suomen avoimien tietojärjestelmien keskus.
+- [CH Open](https://www.ch-open.ch) - Swiss association that has promoted open source software and open standards since 1982 through working groups, events and political advocacy.
+- [CNLL](https://cnll.fr) - French umbrella organization of regional open source business clusters that represents more than 200 companies towards politics and public administration.
+- [COSS.fi](https://coss.fi) - Finnish Centre for Open Systems and Solutions, which connects companies, the public sector, academia and communities around open technologies.
 - [GFOSS](https://gfoss.eu) - Open Technologies Alliance (GFOSS)  is a non-profit organization founded in 2008, 37 Universities and Research Centers are shareholders of GFOSS.
-- [OSBA - Open Source Business Alliance](https://osb-alliance.de) - Bundesverband für digitale Souveränität e.V.
+- [OSBA - Open Source Business Alliance](https://osb-alliance.de) - German open source industry association that campaigns for digital sovereignty and open source in public procurement.
 - [OSSBIG](https://www.ossbig.at) - Open Source Software Business Innovation Group.
 - [Open Source Initiative](https://opensource.org) - As a steward of the Open Source Definition, we set the foundation for the Open source Software ecosystem.
-- [Open Source Sweden](https://opensourcesweden.org) - Föreningen Leverantörer av Öppen Programvara i Sverige Open Source Sweden.
+- [Open Source Sweden](https://opensourcesweden.org) - Swedish industry association of open source suppliers that works on procurement, policy and open standards.
 
 
 ## Platforms
