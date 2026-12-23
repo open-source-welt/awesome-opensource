@@ -42,6 +42,7 @@ List of qualitative and quantitative open source badges.
 
 - [DINAcon](https://dinacon.ch) - Annual Swiss conference on digital sustainability, including open source software, open data and digital policy.
 - [DINAcon Deutschland](https://dinacon.de) - German conference on digital sustainability, organized by the German Informatics Society and partners and modeled on the Swiss DINAcon.
+- [FOSS Backstage](https://foss-backstage.de) - Annual conference in Berlin on the non-technical side of open source: community, management and compliance.
 
 
 ## Foundations
