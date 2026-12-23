@@ -37,9 +37,9 @@ List of qualitative and quantitative open source badges.
 ## Foundations
 
 - [Apache Software Foundation](https://www.apache.org) - A 501(c)3 non-profit public charity organization incorporated in the United States of America.
-- [Eclipse Foundation](https://www.eclipse.org) - The Community for Open Innovation and Collaboration.
-- [Linux Foundation](https://www.linuxfoundation.org) - Decentralized innovation. Built on trust.
-- [FSFE](https://fsfe.org) - Free Software Foundation Europe.
+- [Eclipse Foundation](https://www.eclipse.org) - International non-profit association that hosts more than 450 open source projects for industry collaboration.
+- [Linux Foundation](https://www.linuxfoundation.org) - Neutral host for open technology projects that supports them with infrastructure, business operations, training and events.
+- [FSFE](https://fsfe.org) - Free Software Foundation Europe, a charity that promotes software freedom through public awareness, policy advocacy and legal support.
 
 
 ## Groups
@@ -48,7 +48,7 @@ List of groups that drive Open Source Program Offices (OSPOs).
 
 - [Open Source Observatory (OSOR)](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor) - OSOR is a place where the Free and Open Source software community can come together to publish news, find out about events, find relevant open source software solutions and read about the use of Free and Open Source in public administrations across and beyond Europe.
 - [OSPO Alliance](https://ospo-alliance.org) - Platform for sharing and promoting world class materials on good governance for Open Source Program Offices.
-- [TODO Group](https://todogroup.org) - Talk openly, develop openly.
+- [TODO Group](https://todogroup.org) - Vendor-neutral community of practitioners that develops guides, research and tools for running an Open Source Program Office.
 
 
 ## Organizations
@@ -59,7 +59,7 @@ List of groups that drive Open Source Program Offices (OSPOs).
 - [COSS.fi](https://coss.fi) - Finnish Centre for Open Systems and Solutions, which connects companies, the public sector, academia and communities around open technologies.
 - [GFOSS](https://gfoss.eu) - Open Technologies Alliance (GFOSS)  is a non-profit organization founded in 2008, 37 Universities and Research Centers are shareholders of GFOSS.
 - [OSBA - Open Source Business Alliance](https://osb-alliance.de) - German open source industry association that campaigns for digital sovereignty and open source in public procurement.
-- [OSSBIG](https://www.ossbig.at) - Open Source Software Business Innovation Group.
+- [OSSBIG](https://www.ossbig.at) - Austrian network of IT leaders from business, academia and public administration that promotes open source as part of digital strategies.
 - [Open Source Initiative](https://opensource.org) - As a steward of the Open Source Definition, we set the foundation for the Open source Software ecosystem.
 - [Open Source Sweden](https://opensourcesweden.org) - Swedish industry association of open source suppliers that works on procurement, policy and open standards.
 
