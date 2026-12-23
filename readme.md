@@ -53,7 +53,7 @@ List of groups that drive Open Source Program Offices (OSPOs).
 
 - [APELL](https://www.apell.info) - Association Professionnelle Européenne du Logiciel Libre is Europe’s Open Source Business Association.
 - [CH Open](https://www.ch-open.ch) - Swiss association that has promoted open source software and open standards since 1982 through working groups, events and political advocacy.
-- [CNLL](https://cnll.fr) - French umbrella organization of regional open source business clusters that represents more than 200 companies towards politics and public administration.
+- [CNLL](https://cnll.fr) - French federation of regional open source business clusters that represents more than 200 companies.
 - [COSS.fi](https://coss.fi) - Finnish Centre for Open Systems and Solutions, which connects companies, the public sector, academia and communities around open technologies.
 - [GFOSS](https://gfoss.eu) - Open Technologies Alliance (GFOSS)  is a non-profit organization founded in 2008, 37 Universities and Research Centers are shareholders of GFOSS.
 - [OSBA - Open Source Business Alliance](https://osb-alliance.de) - German open source industry association that campaigns for digital sovereignty and open source in public procurement.
