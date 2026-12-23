@@ -132,6 +132,12 @@ List of open source practices.
 - [Semantic Versioning](https://semver.org) - Specification for version numbers that tells users whether a release contains breaking changes.
 
 
+## Related Lists
+
+- [Awesome Digital Sovereignty](https://github.com/cornelius/awesome-digital-sovereignty#readme) - Definitions, assessments, strategies and initiatives on digital sovereignty.
+- [Awesome OSS Management](https://github.com/todogroup/awesome-ospo#readme) - Tools for managing open source programs, maintained by the TODO Group.
+
+
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
