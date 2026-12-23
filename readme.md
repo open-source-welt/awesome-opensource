@@ -18,6 +18,7 @@
 - [Platforms](#platforms)
 - [Policies](#policies)
 - [Practices](#practices)
+- [Related Lists](#related-lists)
 
 
 ## Alternatives
@@ -130,6 +131,12 @@ List of open source practices.
 - [InnerSource Patterns](https://patterns.innersourcecommons.org) - Reviewed best practices for using open source collaboration inside organizations, written as reusable patterns.
 - [Open Practice Library](https://openpracticelibrary.com) - Collection of practices that help teams collaborate and deliver digital products iteratively.
 - [Semantic Versioning](https://semver.org) - Specification for version numbers that tells users whether a release contains breaking changes.
+
+
+## Related Lists
+
+- [Awesome Digital Sovereignty](https://github.com/cornelius/awesome-digital-sovereignty#readme) - Definitions, assessments, strategies and initiatives on digital sovereignty.
+- [Awesome OSS Management](https://github.com/todogroup/awesome-ospo#readme) - Tools for managing open source programs, maintained by the TODO Group.
 
 
 ## Contributing
