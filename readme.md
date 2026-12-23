@@ -28,7 +28,7 @@ List of open source alternative sites.
 
 List of qualitative and quantitative open source badges.
 
-- [OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org) - The Open Source Security Foundation (OpenSSF) Best Practices badge is a way for Free/Libre and Open Source Software (FLOSS) projects to show that they follow best practices.
+- [OpenSSF Best Practices](https://www.bestpractices.dev) - The Open Source Security Foundation (OpenSSF) Best Practices badge is a way for Free/Libre and Open Source Software (FLOSS) projects to show that they follow best practices.
 - [Shields.io](https://shields.io) - Quality metadata badges for open source projects.
 
 
@@ -45,7 +45,7 @@ List of qualitative and quantitative open source badges.
 List of groups that drive Open Source Program Offices (OSPOs).
 
 - [Open Source Observatory (OSOR)](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor) - OSOR is a place where the Free and Open Source software community can come together to publish news, find out about events, find relevant open source software solutions and read about the use of Free and Open Source in public administrations across and beyond Europe.
-- [OSPO Alliance](https://ospo.zone) - Platform for sharing and promoting world class materials on good governance for Open Source Program Offices.
+- [OSPO Alliance](https://ospo-alliance.org) - Platform for sharing and promoting world class materials on good governance for Open Source Program Offices.
 - [TODO Group](https://todogroup.org) - Talk openly, develop openly.
 
 
@@ -71,7 +71,6 @@ List of platforms aggregating open source information.
 - [Open Hub](https://www.openhub.net) - Discover, Track and Compare Open Source.
 
 ### Ranking
-- [OSCI - Open Source Contributor Index](https://opensourceindex.io) - Open Source Contributor Index tracks and measures open source activity on GitHub by commercial organizations.
 - [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss Institutions Releasing Open Source Software.
 
 
