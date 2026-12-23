@@ -40,6 +40,7 @@ List of qualitative and quantitative open source badges.
 
 - [DINAcon](https://dinacon.ch) - Annual Swiss conference on digital sustainability, including open source software, open data and digital policy.
 - [DINAcon Deutschland](https://dinacon.de) - German conference on digital sustainability, organized by the German Informatics Society and partners and modeled on the Swiss DINAcon.
+- [FOSDEM](https://fosdem.org) - Free, volunteer-run conference in Brussels where open source developers and communities meet every year.
 - [FOSS Backstage](https://foss-backstage.de) - Annual conference in Berlin on the non-technical side of open source: community, management and compliance.
 
 
@@ -73,8 +74,11 @@ List of groups that drive Open Source Program Offices (OSPOs).
 - [Creative Commons Licenses](https://creativecommons.org/cc-licenses/) - Standard licenses for sharing content such as texts, images and educational material.
 - [DCO App](https://github.com/apps/dco) - GitHub App that checks whether contributors have signed off their commits under the Developer Certificate of Origin.
 - [Four Freedoms](https://fsfe.org/freesoftware/freesoftware.en.html) - Explanation of the rights to use, study, share and improve software that define Free Software.
+- [OpenChain](https://openchainproject.org) - Community that maintains the ISO/IEC standards for open source license compliance and security assurance.
 - [Open Source Definition](https://opensource.org/osd) - Criteria that the distribution terms of open source software must meet.
 - [OSI Approved Licenses](https://opensource.org/licenses) - Reference of all licenses that the Open Source Initiative has approved as open source.
+- [REUSE](https://reuse.software) - Recommendations by the FSFE for adding clear, machine-readable copyright and license information to every file.
+- [SPDX](https://spdx.dev) - Open ISO/IEC standard for describing software components, licenses and security references in a Software Bill of Materials.
 
 
 ## Organizations
@@ -88,6 +92,7 @@ List of groups that drive Open Source Program Offices (OSPOs).
 - [OSSBIG](https://www.ossbig.at) - Austrian network of IT leaders from business, academia and public administration that promotes open source as part of digital strategies.
 - [Open Source Initiative](https://opensource.org) - Steward of the Open Source Definition that approves licenses and advocates for open source.
 - [Open Source Sweden](https://opensourcesweden.org) - Swedish industry association of open source suppliers that works on procurement, policy and open standards.
+- [Sovereign Tech Agency](https://www.sovereign.tech) - German agency that invests public money in the maintenance and security of foundational open source technologies.
 
 
 ## Platforms
@@ -95,13 +100,17 @@ List of groups that drive Open Source Program Offices (OSPOs).
 List of platforms aggregating open source information.
 
 ### Directory
+- [openCode](https://opencode.de/en) - Platform of the German public administration for developing, sharing and finding open source software.
 - [opensource.admin.ch](https://www.opensource.admin.ch/en/) - Catalog of open source software published by the Swiss Confederation, cantons and municipalities.
 - [OSS Directory](https://www.ossdirectory.com) - Swiss directory of open source providers, products, customers and success stories.
+- [Software Heritage](https://www.softwareheritage.org) - Universal archive that collects and preserves publicly available source code.
 
 ### Insight
+- [CHAOSS](https://chaoss.community) - Community that defines metrics and builds tools for measuring the health of open source projects.
 - [is it really FOSS?](https://isitreallyfoss.com) - Independent reviews of whether projects are as free and open source as advertised.
 - [Open Hub](https://www.openhub.net) - Directory for discovering, tracking and comparing open source projects.
 - [Open Source Study Switzerland](https://oss-studie.ch) - Survey results on open source use and trends in Swiss companies and public authorities, in German.
+- [OpenSSF Scorecard](https://scorecard.dev) - Automated checks that assess open source projects for risky security practices.
 
 ### Ranking
 - [Swiss OSS Benchmark](https://ossbenchmark.com) - Ranking of Swiss institutions that release open source software.
