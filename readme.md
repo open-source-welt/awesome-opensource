@@ -18,7 +18,6 @@
 - [Platforms](#platforms)
 - [Policies](#policies)
 - [Practices](#practices)
-- [Related Lists](#related-lists)
 
 
 ## Alternatives
