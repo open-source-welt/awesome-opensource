@@ -8,9 +8,14 @@ project you agree to abide by its terms.
 
 Ensure your pull request adheres to the following guidelines:
 
-- Make sure you take care of this
-- And this as well
-- And don't forget to check this
+- Only suggest resources about the open source ecosystem, such as organizations, guides, licensing, policies, platforms or events. Individual software projects are out of scope.
+- Only suggest resources that you know and can personally recommend. Explain why in the pull request, and disclose any affiliation.
+- Make sure the resource is maintained, publicly accessible and not yet in the list.
+- Use the format `- [Name](https://example.org) - Description.`
+- Describe objectively what the resource offers, in English. Start with a capital letter, end with a period and avoid slogans.
+- Add the entry to the matching section in alphabetical order. If you propose a new section, add it to the contents as well.
+- Open one pull request per suggestion.
+- Run `npx awesome-lint` and fix the reported errors.
 
 Thank you for your suggestions!
 
