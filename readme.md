@@ -1,5 +1,7 @@
 # Awesome Open Source Ecosystem [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<a href="https://open-source.world"><picture><source media="(prefers-color-scheme: dark)" srcset="media/logo-dark.svg"><img src="media/logo.svg" alt="Globe with location pins" align="right" width="120"></picture></a>
+
 > Open source beyond the code: its organizations, practices and platforms.
 
 
@@ -85,3 +87,8 @@ List of open source practices.
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
+
+
+## Footnotes
+
+Logo: [Distributed Locations](https://commons.wikimedia.org/wiki/File:Icon_DINA_Voraussetzungen_Digitale_Nachhaltigkeit_04_Verteilte_Standorte_Farbig.svg) by [Jon Opprecht](https://jonopprecht.com), cropped and with a variant for dark mode.
